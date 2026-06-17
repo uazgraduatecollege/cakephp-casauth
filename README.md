@@ -1,6 +1,6 @@
-# CAS Authentication for CakePHP 4.x
+# CAS Authentication for CakePHP 5.x
 
-Very basic CAS Authentication for CakePHP 4.
+Very basic CAS Authentication for CakePHP 5.
 
 ## Installing via composer
 

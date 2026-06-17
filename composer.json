@@ -22,12 +22,17 @@
         "name": "Lee Marsh",
         "email": "rmarsh1@arizona.edu",
         "role": "Developer"
+      },
+      {
+        "name": "Ratish Shrestha",
+        "email": "ratish@arizona.edu",
+        "role": "Developer"
       }
     ],
     "minimum-stability": "dev",
     "require": {
-        "php": ">=7.2",
-        "cakephp/cakephp": "^4.0",
+        "php": ">=8.3",
+        "cakephp/cakephp": "^5.3",
         "apereo/phpcas": "^1.6"
     },
     "require-dev": {
